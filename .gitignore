@@ -1,0 +1,14 @@
+.venv/
+venv/
+env/
+project/venv/
+__pycache__/
+*/__pycache__/
+*.pyc
+.env
+.env.*
+.vscode/
+.idea/
+offline_packages/
+installers/
+nginx-1.30.3/
