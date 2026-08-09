@@ -1,7 +1,7 @@
 PHOENIX PORTAL FRAMEWORK - SETUP GUIDE
 =======================================
-Developer: Dhruv
-Project: Phoenix Portal Framework
+Developer: Dhananjay Purohit
+Project: High Performance Web Dev Application
 Tech Stack: FastAPI + PostgreSQL + Redis + Nginx
 =======================================
 
